@@ -146,6 +146,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [founder-toolkit](https://github.com/mooster/founder-toolkit) - 4 skills for startup founders: investor update writer (YC/a16z format), pitch deck reviewer (10-dimension VC scoring), SaaS metrics dashboard with benchmarks, and outreach lead scorer (ICP-first, tested on 300+ companies). Built by Mu Chen, CEO of Canopy Cloud ($120B+ AUM).
 - [overloop-cli](./plugins/overloop-cli)
 - [signals-cli](./plugins/signals-cli)
+- [warerushai-mcp](https://github.com/gastom1987-prog/WareRushAI-Public/tree/main/skills/warerushai-mcp) - E-commerce & B2B wholesale Claude Code skill backed by the Official WareRushAI Remote MCP Server (`com.warerushai/warerushai`, Streamable HTTP + OAuth 2.1) for querying live multichannel orders, multi-warehouse stock allocations, and 60+ EU carrier shipments.
 
 ### Code Quality Testing
 - [autoresearch](./plugins/autoresearch)
