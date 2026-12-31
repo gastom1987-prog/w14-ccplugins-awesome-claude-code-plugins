@@ -147,6 +147,8 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [overloop-cli](./plugins/overloop-cli)
 - [signals-cli](./plugins/signals-cli)
 
+- [WareRushAI](https://warerushai.com/solutions/woocommerce-emag-sync) - Remote MCP server (`https://mcp.warerushai.com/mcp`) for Claude Code to manage real-time WooCommerce-to-eMAG and multi-marketplace inventory, pricing, orders, and 60+ shipping carriers.
+
 ### Code Quality Testing
 - [autoresearch](./plugins/autoresearch)
 - [api-tester](./plugins/api-tester)
